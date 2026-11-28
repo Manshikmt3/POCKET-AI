@@ -1,6 +1,6 @@
 # 💰 Pocket AI — Full Stack AI Finance Platform
 
-> 🚀 A smart, AI-powered personal finance manager built with **Next.js 16**, **Supabase**, **Prisma**, **Clerk**, **Inngest**, **ArcJet**, and **Shadcn UI**
+> 🚀 A smart, AI-powered personal finance manager built with **Next.js 16**, **Supabase**, **Prisma**, **Clerk**, **Inngest**, **ArcJet**, and **Shadcn UI.**
 
 ---
 
