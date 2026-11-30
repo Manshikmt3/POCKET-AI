@@ -59,6 +59,7 @@ Create a `.env` file in the root directory:
 DATABASE_URL=
 DIRECT_URL=
 
+
 # 🔐 Clerk Authentication
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
 CLERK_SECRET_KEY=
